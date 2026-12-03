@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.liltrickz/helix-mcp",
+  "description": "Official hosted remote MCP server for Helix: AI Setter, WhatsApp Business API & Instagram CRM, native calendar booking, and Meta Ads CAPI.",
+  "websiteUrl": "https://gethelix.es/conecta-tu-ia",
+  "repository": {
+    "url": "https://github.com/liltrickz/helix-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.gethelix.es/mcp"
+    }
+  ]
+}
