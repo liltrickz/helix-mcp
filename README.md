@@ -1,5 +1,7 @@
 # Helix MCP Server (`https://mcp.gethelix.es/mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-liltrickz-helix-mcp-ca7d1ed6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-liltrickz-helix-mcp-ca7d1ed6)
+
 Official hosted remote **Model Context Protocol (MCP)** server for **[Helix](https://gethelix.es/)** — AI Setter, WhatsApp Business API & Instagram DM CRM, native calendar booking, automations, and Meta Ads Conversion API (CAPI) for Spanish-speaking high-ticket businesses, coaches, academies, clinics, and agencies.
 
 > **En español:** Servidor MCP remoto oficial de **[Helix](https://gethelix.es/conecta-tu-ia)** para conectar **Claude**, **Claude Code**, **ChatGPT**, **Cursor** y **VS Code** directamente a tu cuenta de Helix (leads de WhatsApp e Instagram, CRM, bot setter IA, automatizaciones, formularios y webs), con login OAuth y aprobación humana para todo lo que sale hacia tus leads.
